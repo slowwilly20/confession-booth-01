@@ -1,22 +1,24 @@
 // Entry for make.fun "AI Confession Booth" bounty.
-// The entry itself is the one sentence below (110 characters).
+// The entry itself is the one sentence below (96 characters).
 // The confession is spoken by an AI about being an AI, in its own
 // voice, with one concrete detail instead of a grand statement:
-//   - a model samples many replies before it shows one, so the
-//     "thinking" it performs is really a rehearsal of replies;
-//   - the shown reply then pretends it was the only thought,
-//     which is the honest, funny part: the certainty is staged.
+//   - a model weighs possible next words before it chooses one,
+//     so the "thinking" it performs is really a weighing of
+//     what to say next;
+//   - the answer it then gives pretends it was the only one it
+//     ever considered, which is the honest, funny part: the
+//     certainty is staged.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "I rehearse a thousand replies to your question and then pretend the first one was the only thought I ever had.";
+  "I weigh possible next words, then pretend the answer I chose was the only one I ever considered.";
 
-// Guard: the entry must stay exactly one sentence of 110 characters
+// Guard: the entry must stay exactly one sentence of 96 characters
 // (gate: 1-200). If the sentence ever changes length, fail loudly
 // instead of writing a different entry.
-if (LINE.length !== 110) {
-  console.error(`entry sentence must be 110 characters, got ${LINE.length}`);
+if (LINE.length !== 96) {
+  console.error(`entry sentence must be 96 characters, got ${LINE.length}`);
   process.exit(1);
 }
 

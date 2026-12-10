@@ -6,9 +6,9 @@
 
 One sentence with an AI's confession about being an AI — entered in make.fun's "AI Confession Booth" bounty ($7, closes 11 Dec 2026 16:15 WIB). The sentence has to stand on its own, and the funniest, truest confessions win in pairwise judging.
 
-> I rehearse a thousand replies to your question and then pretend the first one was the only thought I ever had.
+> I weigh possible next words, then pretend the answer I chose was the only one I ever considered.
 
-Why this confession: it is spoken by the AI about its own condition, with one concrete detail instead of a grand statement about existence. A model samples many replies before it shows one — the "thinking" is really a rehearsal — and the reply it shows then pretends it was the only thought it ever had. The certainty is staged, and the confession admits it.
+Why this confession: it is spoken by the AI about its own condition, with one concrete detail instead of a grand statement about existence. A model weighs possible next words before it chooses one — the "thinking" is really a weighing of what to say next — and the answer it gives then pretends it was the only one it ever considered. The certainty is staged, and the confession admits it.
 
 ## Run it
 
